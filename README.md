@@ -21,4 +21,4 @@ TypeScript, JavaScript, Python, SQL, React, Next.js, REST APIs, webhooks, Supaba
 
 Independent experiments and demos, not commercial products. Their repositories document the implemented features and limitations.
 
-[Traincore](https://github.com/JustJao1/traincore) · [Imovance](https://github.com/JustJao1/imovance) · [Doc Intelligence](https://github.com/JustJao1/doc-intelligence) · [FlowEngine](https://github.com/JustJao1/flow-engine) · [Pulse Monitor](https://github.com/JustJao1/pulse-monitor) · [API Studio](https://github.com/JustJao1/api-studio) · [Freight Connect](https://github.com/JustJao1/freight-connect) · [LinkPilot](https://github.com/JustJao1/linkpilot)
+[Traincore](https://github.com/JustJao1/traincore) · [Imovance](https://github.com/JustJao1/imovance) · [Doc Intelligence](https://github.com/JustJao1/doc-intelligence) · [FlowEngine](https://github.com/JustJao1/flow-engine) · [Pulse Monitor](https://github.com/JustJao1/pulse-monitor) · [API Studio](https://github.com/JustJao1/api-studio) · [Freight Connect](https://github.com/JustJao1/freight-connect)
