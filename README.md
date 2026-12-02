@@ -1,24 +1,24 @@
 # João Victor da Silva
 
-Software developer based in São Carlos, Brazil. I build practical web applications, SaaS products and automation tools, with an interest in backend engineering and product development.
+Junior software developer and creator of [Meu Ritmo](https://meuritmo.net), an independent web platform for personal planning and finances. Admitted to Software Engineering at PUC-Campinas, with entry planned for 2027.
 
-[Portfolio](https://jv-software-portfolio.vercel.app/) · [Projects](https://github.com/JustJao1?tab=repositories)
+I work with web development, REST APIs, databases and integrations. I'm looking for junior development opportunities, remotely or on-site in Campinas, Brazil.
 
-## Selected work
+[Portfolio](https://justjao1.vercel.app/) · [Resume (EN)](https://justjao1.vercel.app/Joao_Victor_Resume_EN.pdf) · [Currículo (PT)](https://justjao1.vercel.app/Joao_Victor_Curriculo_PT.pdf) · [Email](mailto:silva.joao.232334@gmail.com)
 
-| Project | Focus | |
-| --- | --- | --- |
-| [Meu Ritmo](https://github.com/JustJao1/meu-ritmo) | Personal organization SaaS, authentication and payments | [Live product](https://meuritmo.net) |
-| [Meu Ritmo App](https://github.com/JustJao1/meu-ritmo-app) | Android companion and offline tools | [App](https://meuritmo.net/app) |
-| [Imovance](https://github.com/JustJao1/imovance) | Property operations and financial records | [Demo](https://imovel-em-dia-portfolio.vercel.app) |
-| [Doc Intelligence](https://github.com/JustJao1/doc-intelligence) | Document search, field extraction, version comparison and evidence notes. | [Demo](https://portfolio-suite-jv.vercel.app/doc) |
-| [FlowEngine](https://github.com/JustJao1/flow-engine) | Visual workflow editor for branching JSON transformations. | [Demo](https://portfolio-suite-jv.vercel.app/flow) |
-| [Pulse Monitor](https://github.com/JustJao1/pulse-monitor) | Service health and incident investigation workspace. | [Demo](https://portfolio-suite-jv.vercel.app/pulse) |
-| [Freight Connect](https://github.com/JustJao1/freight-connect) | Freight marketplace prototype for finding replacement loads and estimating trip profitability. | [Demo](https://portfolio-suite-jv.vercel.app/freight) |
-| [API Studio](https://github.com/JustJao1/api-studio) | HTTP request workbench and response contract testing. | [Demo](https://portfolio-suite-jv.vercel.app/api) |
+## Main projects
 
-## Technical interests
+- **[Meu Ritmo](https://github.com/JustJao1/meu-ritmo)** — Published SaaS with scheduling, personal finance, authentication, access control and Asaas Pix payments. Built with TypeScript, React, Next.js, Cloudflare Workers, D1 and Supabase. [Live product](https://meuritmo.net)
+- **[Meu Ritmo App](https://github.com/JustJao1/meu-ritmo-app)** — Companion Android app with native alarms, offline notes and access to the web platform. [Download](https://meuritmo.net/download)
 
-TypeScript, JavaScript, React, Next.js, Python, SQL, REST APIs, authentication, payment integration and automation. I use AI-assisted development as part of my workflow and work to understand, test and maintain the software I publish.
+## Technical skills
 
-I'm interested in junior software development and automation opportunities. The portfolio demos use fictional data and limited integrations; their individual repositories explain the scope and remaining limitations.
+TypeScript, JavaScript, Python, SQL, React, Next.js, REST APIs, webhooks, Supabase, Cloudflare Workers, Git and GitHub Actions. I use AI tools to support implementation, debugging, code review and testing.
+
+[Engineering documentation](https://github.com/JustJao1/meu-ritmo/blob/main/docs/engineering-quality.md) · [CI results](https://github.com/JustJao1/meu-ritmo/actions/runs/46111126504)
+
+## Other projects
+
+Independent experiments and demos, not commercial products. Their repositories document the implemented features and limitations.
+
+[Traincore](https://github.com/JustJao1/traincore) · [Imovance](https://github.com/JustJao1/imovance) · [Doc Intelligence](https://github.com/JustJao1/doc-intelligence) · [FlowEngine](https://github.com/JustJao1/flow-engine) · [Pulse Monitor](https://github.com/JustJao1/pulse-monitor) · [API Studio](https://github.com/JustJao1/api-studio) · [Freight Connect](https://github.com/JustJao1/freight-connect) · [LinkPilot](https://github.com/JustJao1/linkpilot)
