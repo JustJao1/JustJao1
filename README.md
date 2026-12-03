@@ -1,6 +1,6 @@
 # João Victor da Silva
 
-![Building software — animated diagram of connected systems](./assets/engineering-motion.svg)
+![Independent developer workspace — original vector illustration with subtle motion](./assets/engineering-motion.svg)
 
 Junior software developer and creator of [Meu Ritmo](https://meuritmo.net), an independent web platform for personal planning and finances, and [SearchJobs](https://searchjobs-global.vercel.app/), a global job and course discovery platform in beta. Admitted to Software Engineering at PUC-Campinas, with entry planned for 2027.
 
@@ -15,7 +15,7 @@ I work with web development, REST APIs, databases and integrations. I'm looking 
 
 - **[SearchJobs](https://searchjobs-global.vercel.app/)** — Beta platform for job and course discovery across multiple professional fields, with Python and JavaScript serverless APIs, job indexing, source revalidation, multilingual search and AI-assisted discovery. Hosted on Vercel; catalog entries are not all independently verified as open.
 
-![Development pipeline: code, test, deploy](./assets/development-pipeline.svg)
+![Development workflow: build, test, release](./assets/development-pipeline.svg)
 
 ## Technical skills
 
