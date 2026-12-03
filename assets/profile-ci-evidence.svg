@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="113" viewBox="0 0 960 113" role="img" aria-labelledby="t d">
+<title id="t">Meu Ritmo — documented engineering results</title><desc id="d">On November 28, 2026, 392 Node tests and 12 Playwright tests passed; line coverage was 71.92 percent in the instrumented scope. Historical CI evidence.</desc>
+<style>.ink{fill:#e6e2db}.muted{fill:#a9aaa9}.rule{stroke:#4c4e50}.bar{fill:#77654d}.track{fill:#343638}.accent{fill:#d0b38a}@media(prefers-color-scheme:light){.ink{fill:#242628}.muted{fill:#616365}.rule{stroke:#c1c4c5}.bar{fill:#9b784e}.track{fill:#dedddb}.accent{fill:#876139}}@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<path d="M10 8H950M10 105H950M318 21V93M600 21V93" class="rule" stroke-width="1" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="12" y="26" font-size="10" letter-spacing="1.45" class="muted">MEU RITMO / CI EVIDENCE</text><text x="948" y="26" text-anchor="end" font-size="10" letter-spacing=".9" class="muted">28 NOV 2026</text>
+<text x="12" y="70" font-size="38" font-weight="600" letter-spacing="-1.7" class="ink">392</text><text x="108" y="66" font-size="14" class="ink">Node tests</text><text x="108" y="83" font-size="11" class="muted">passed</text>
+<text x="342" y="70" font-size="38" font-weight="600" letter-spacing="-1.7" class="ink">12</text><text x="407" y="66" font-size="14" class="ink">Playwright tests</text><text x="407" y="83" font-size="11" class="muted">passed</text>
+<text x="623" y="63" font-size="29" font-weight="600" letter-spacing="-1" class="ink">71.92%</text><text x="948" y="61" text-anchor="end" font-size="11" class="muted">LINE COVERAGE*</text>
+<rect x="624" y="75" width="324" height="3" rx="1.5" class="track"/><rect x="624" y="75" width="233.0208" height="3" rx="1.5" class="bar"/>
+<rect x="624" y="75" width="0" height="3" rx="1.5" class="accent motion"><animate attributeName="width" values="0;233.0208;233.0208;0" keyTimes="0;.18;.94;1" dur="13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.78;.94;1" dur="13s" repeatCount="indefinite"/></rect>
+<text x="948" y="94" text-anchor="end" font-size="10" class="muted">*Instrumented scope only</text>
+</g></svg>
