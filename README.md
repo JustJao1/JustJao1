@@ -1,6 +1,6 @@
 # João Victor da Silva
 
-[![Software development — real Meu Ritmo web and mobile download page previews](./assets/profile-editorial-work.svg)](https://justjao1.vercel.app/)
+[![Software development — real Meu Ritmo web and mobile download page previews](./assets/profile-editorial-work-v2.svg)](https://justjao1.vercel.app/)
 
 **Junior Software Developer** · Full-stack development & automation  
 São Carlos, SP, Brazil · Software Engineering at PUC-Campinas (admitted, expected entry in 2027)
