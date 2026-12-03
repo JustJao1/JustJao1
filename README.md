@@ -1,5 +1,7 @@
 # João Victor da Silva
 
+![Building software — animated diagram of connected systems](./assets/engineering-motion.svg)
+
 Junior software developer and creator of [Meu Ritmo](https://meuritmo.net), an independent web platform for personal planning and finances. Admitted to Software Engineering at PUC-Campinas, with entry planned for 2027.
 
 I work with web development, REST APIs, databases and integrations. I'm looking for junior development opportunities, remotely or on-site in Campinas, Brazil.
@@ -10,6 +12,8 @@ I work with web development, REST APIs, databases and integrations. I'm looking 
 
 - **[Meu Ritmo](https://github.com/JustJao1/meu-ritmo)** — Published SaaS with scheduling, personal finance, authentication, access control and Asaas Pix payments. Built with TypeScript, React, Next.js, Cloudflare Workers, D1 and Supabase. [Live product](https://meuritmo.net)
 - **[Meu Ritmo App](https://github.com/JustJao1/meu-ritmo-app)** — Companion Android app with native alarms, offline notes and access to the web platform. [Download](https://meuritmo.net/download)
+
+![Development pipeline: code, test, deploy](./assets/development-pipeline.svg)
 
 ## Technical skills
 
