@@ -1,5 +1,7 @@
 # João Victor da Silva
 
+![Web, mobile and backend development — animated accent](./assets/profile-header-v3.svg)
+
 **Junior Software Developer** · Full-stack development & automation  
 São Carlos, SP, Brazil · Software Engineering at PUC-Campinas (admitted, expected entry in 2027)
 
@@ -35,11 +37,13 @@ The companion Android application, with native alarms, offline notes and access 
 
 ### SearchJobs
 
-A global job and course discovery platform in beta. Built API routes, listing indexing and source revalidation, multilingual search and AI-assisted discovery. Listing availability is confirmed at the original source.
+A global job and course discovery platform in beta. Built API routes, listing indexing and source revalidation, multilingual search and AI-assisted discovery. Check listing availability at the original source.
 
 `Python` · `JavaScript` · `REST APIs` · `Vercel`
 
 [Live beta](https://searchjobs-global.vercel.app/)
+
+![Development workflow: build, test, release](./assets/profile-workflow-v3.svg)
 
 ## Technical skills
 
