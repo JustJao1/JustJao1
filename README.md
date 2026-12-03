@@ -1,30 +1,61 @@
 # João Victor da Silva
 
-![Independent developer workspace — original vector illustration with subtle motion](./assets/engineering-motion.svg)
+**Junior Software Developer** · Full-stack development & automation  
+São Carlos, SP, Brazil · Software Engineering at PUC-Campinas (admitted, expected entry in 2027)
 
-Junior software developer and creator of [Meu Ritmo](https://meuritmo.net), an independent web platform for personal planning and finances, and [SearchJobs](https://searchjobs-global.vercel.app/), a global job and course discovery platform in beta. Admitted to Software Engineering at PUC-Campinas, with entry planned for 2027.
+I build and maintain web applications, Android apps and backend services. My experience comes from independent projects involving APIs, databases, authentication, payments and automated data collection.
 
-I work with web development, REST APIs, databases and integrations. I'm looking for junior development opportunities, remotely or on-site in Campinas, Brazil.
+Open to junior software development roles, remotely or on-site in São Carlos and Campinas.
 
 [Portfolio](https://justjao1.vercel.app/) · [Resume (EN)](https://justjao1.vercel.app/Joao_Victor_Resume_EN.pdf) · [Currículo (PT)](https://justjao1.vercel.app/Joao_Victor_Curriculo_PT.pdf) · [Email](mailto:silva.joao.232334@gmail.com)
 
-## Main projects
+## Selected work
 
-- **[Meu Ritmo](https://github.com/JustJao1/meu-ritmo)** — Published SaaS with scheduling, personal finance, authentication, access control and Asaas Pix payments. Built with TypeScript, React, Next.js, Cloudflare Workers, D1 and Supabase. [Live product](https://meuritmo.net)
-- **[Meu Ritmo App](https://github.com/JustJao1/meu-ritmo-app)** — Companion Android app with native alarms, offline notes and access to the web platform. [Download](https://meuritmo.net/download)
+### Meu Ritmo
 
-- **[SearchJobs](https://searchjobs-global.vercel.app/)** — Beta platform for job and course discovery across multiple professional fields, with Python and JavaScript serverless APIs, job indexing, source revalidation, multilingual search and AI-assisted discovery. Hosted on Vercel; catalog entries are not all independently verified as open.
+A published SaaS for personal planning and finance. Implemented scheduling, budgeting, authentication, access control and Pix payment integration through Asaas.
 
-![Development workflow: build, test, release](./assets/development-pipeline.svg)
+`TypeScript` · `React` · `Next.js` · `Cloudflare Workers` · `D1` · `Supabase`
+
+[Live product](https://meuritmo.net) · [Source code](https://github.com/JustJao1/meu-ritmo) · [Engineering documentation](https://github.com/JustJao1/meu-ritmo/blob/main/docs/engineering-quality.md)
+
+<details>
+<summary>Product preview</summary>
+<br>
+<a href="https://meuritmo.net"><img src="https://raw.githubusercontent.com/JustJao1/portfolio/main/screenshots/ritmo.jpg" alt="Meu Ritmo public landing page, showing its planning and personal organization interface" width="640"></a>
+</details>
+
+### Meu Ritmo App
+
+The companion Android application, with native alarms, offline notes and access to the web platform.
+
+`JavaScript` · `Android` · `Gradle`
+
+[Source code](https://github.com/JustJao1/meu-ritmo-app) · [Android download](https://meuritmo.net/download)
+
+### SearchJobs
+
+A global job and course discovery platform in beta. Built API routes, listing indexing and source revalidation, multilingual search and AI-assisted discovery. Listing availability is confirmed at the original source.
+
+`Python` · `JavaScript` · `REST APIs` · `Vercel`
+
+[Live beta](https://searchjobs-global.vercel.app/)
 
 ## Technical skills
 
-TypeScript, JavaScript, Python, SQL, React, Next.js, REST APIs, webhooks, Supabase, Cloudflare Workers, Git and GitHub Actions. I use AI tools to support implementation, debugging, code review and testing.
+| Area | Technologies |
+| :--- | :--- |
+| Languages | TypeScript, JavaScript, Python, SQL |
+| Frontend | React, Next.js, HTML, CSS |
+| Backend & data | Node.js, REST APIs, webhooks, PostgreSQL, Supabase, Cloudflare Workers |
+| Quality & delivery | Git, GitHub Actions, Playwright, Docker Compose, Vercel |
 
-[Engineering documentation](https://github.com/JustJao1/meu-ritmo/blob/main/docs/engineering-quality.md) · [CI results](https://github.com/JustJao1/meu-ritmo/actions/runs/46111126504)
+## Engineering practice
+
+I use automated tests, CI workflows and technical documentation to support implementation and maintenance. AI tools assist my development and review process; published test results and their limitations are documented separately.
+
+[Engineering evidence](https://justjao1.vercel.app/#engineering) · [Meu Ritmo CI workflow](https://github.com/JustJao1/meu-ritmo/actions/workflows/engineering-quality.yml)
 
 ## Other projects
 
-Independent experiments and demos, not commercial products. Their repositories document the implemented features and limitations.
-
-[Traincore](https://github.com/JustJao1/traincore) · [Imovance](https://github.com/JustJao1/imovance) · [Doc Intelligence](https://github.com/JustJao1/doc-intelligence) · [FlowEngine](https://github.com/JustJao1/flow-engine) · [Pulse Monitor](https://github.com/JustJao1/pulse-monitor) · [API Studio](https://github.com/JustJao1/api-studio) · [Freight Connect](https://github.com/JustJao1/freight-connect)
+Additional prototypes and technical experiments are available in my [portfolio](https://justjao1.vercel.app/) and [repositories](https://github.com/JustJao1?tab=repositories).
